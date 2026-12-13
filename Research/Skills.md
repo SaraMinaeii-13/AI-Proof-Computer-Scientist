@@ -33,4 +33,9 @@
 
 ## ۸. منابع
 
-منابع و مراجع تحقیقاتی.
+
+1. World Economic Forum. (2023). *The Future of Jobs Report 2023.*
+
+2. World Economic Forum. (2025). *The Future of Jobs Report 2025.*
+
+3. World Economic Forum. (2026). *The Future of Jobs Report 2027.*
