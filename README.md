@@ -42,10 +42,9 @@
 
 ## 📚 منابع اصلی پژوهش
 
-1. **The Future of Jobs Report 2023**
-2. **The Future of Jobs Report 2025** 
-3. **The Future of Jobs Report 2027**
-4. **A New Future of Work: The Race to Deploy AI and Raise Skills in Europe and Beyond** — McKinsey Global Institute
+1. **The Future of Jobs Report 2025** 
+2. **The Future of Jobs Report 2027**
+3. **Agents, robots, and us: Skill partnerships in the age of AI** — McKinsey Global Institute
 
 ## 🔍 خروجی نهایی
 
