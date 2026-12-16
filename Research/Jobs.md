@@ -9,13 +9,13 @@
   ## ۳. دسته بندی مشاغل براساس گزارش های جهانی
   ### ۳.۱ مشاغل سریع الرشد(Fast-Growing)
   - مهندسی هوش مصنوعی و یادگیری ماشین(AI/ML Engineer)
-  - دانشمند و تحلیل گر داده(Data Scientist &Analyst)
+  - دانشمند و تحلیل گر داده(Data Scientist & Analyst)
   - متخصص امنیت سایبری(Cybersecurity Specialist)
   - مهندس داده و رایانش ابری(Cloud & Data Engineer)
-  ### ۳.۲ مشاغل درحال دگرگونی و افول(Declining Transforming)
+  ### ۳.۲ مشاغل درحال دگرگونی و افول(Declining & (Transforming
   - توسعه دهنده نرم افزار مقدماتی(Junior Programmer)
   - کارشناس تست سنتی نرم افزار(Manual QA Tester)
-  - اپراتور و پشتیبان فنی سطح یک(System Operations&Support)
+  - اپراتور و پشتیبان فنی سطح یک(System Operations & Support)
   ### ۳.۳ تغییر نقش و وظایف مهندسی نرم افزار
   - گذار از کدنویسی دستی به نظارت و معماری سیستم
   - پرامپت نویسی و کار با ابزار های کمکی(AI-Assisted Coding)
