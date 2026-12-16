@@ -261,6 +261,5 @@
 
 2. World Economic Forum. (2027). *The Future of Jobs Report 2027.*
 
-3. McKinsey Global Institute. (2024). *A New Future of Work: The Race to Deploy AI and Raise Skills in Europe and Beyond.*
+3. McKinsey Global Institute. Agents, robots, and us: Skill partnerships in the age of AI
 
-4. McKinsey Global Institute. (2025). *Agents, Robots, and Us: Skill Partnerships in the Age of AI.*
