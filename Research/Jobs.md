@@ -12,7 +12,7 @@
   - دانشمند و تحلیل گر داده(Data Scientist & Analyst)
   - متخصص امنیت سایبری(Cybersecurity Specialist)
   - مهندس داده و رایانش ابری(Cloud & Data Engineer)
-  ### ۳.۲ مشاغل درحال دگرگونی و افول(Declining & (Transforming
+  ### ۳.۲ مشاغل درحال دگرگونی و افول(Declining & Transforming)
   - توسعه دهنده نرم افزار مقدماتی(Junior Programmer)
   - کارشناس تست سنتی نرم افزار(Manual QA Tester)
   - اپراتور و پشتیبان فنی سطح یک(System Operations & Support)
