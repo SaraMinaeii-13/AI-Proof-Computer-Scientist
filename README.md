@@ -21,10 +21,11 @@
 ## 👥 اعضای گروه و تقسیم وظایف
 
 | عضو گروه | مسئولیت |
+
 |---|---|
-|(`aydasoltani04`) | بررسی و تحلیل مشاغل آینده |
-|(`Sepehr-11`) | مقایسه و تحلیل گزارش‌های آینده مشاغل |
-|(`SaraMinaeii-13`) | بررسی و تحلیل مهارت‌های موردنیاز مهندسان کامپیوتر |
+|(`Fatemeh Soltani`) | بررسی و تحلیل مشاغل آینده |
+|(`Sepehr Bagheri`) | مقایسه و تحلیل گزارش‌های آینده مشاغل |
+|(`Sara Minaei Azar`) | بررسی و تحلیل مهارت‌های موردنیاز مهندسان کامپیوتر |
 
 ### 🤝 فعالیت مشترک گروه
 
@@ -39,14 +40,13 @@
 | `Research/Comparison.md` | مقایسه گزارش‌های آینده مشاغل |
 | `Research/Roadmap.md` | نقشه راه پنج‌ساله مهندسان کامپیوتر |
 
-## 📚 منابع پژوهش
+## 📚 منابع اصلی پژوهش
 
-گزارش‌های آینده مشاغل، منابع علمی و پژوهشی و مطالب معتبر مرتبط با آینده بازار کار و هوش مصنوعی.
+1. **The Future of Jobs Report 2023**
+2. **The Future of Jobs Report 2025** 
+3. **The Future of Jobs Report 2027**
+4. **A New Future of Work: The Race to Deploy AI and Raise Skills in Europe and Beyond** — McKinsey Global Institute
 
 ## 🔍 خروجی نهایی
 
 ارائه تحلیلی جامع از آینده مهندسی کامپیوتر و تدوین نقشه راهی کاربردی برای توسعه مهارت‌های موردنیاز در پنج سال آینده.
-
----
-
-*Academic Research Project | Computer Engineering*
